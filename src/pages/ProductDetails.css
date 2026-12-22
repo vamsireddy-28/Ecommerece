@@ -1,0 +1,157 @@
+.product-details-page {
+  padding: 20px 16px 40px;
+}
+
+.details-message {
+  max-width: 600px;
+  margin: 60px auto;
+  text-align: center;
+  font-size: 18px;
+  color: #444;
+}
+
+.details-card {
+  max-width: 1100px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: 30px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.details-image img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+  border-radius: 10px;
+  background: #fafafa;
+  padding: 15px;
+}
+
+.details-info h3 {
+  font-size: 26px;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.detail-row {
+  display: block;
+  margin-bottom: 10px;
+  font-size: 15px;
+  color: #555;
+}
+
+.detail-row b,
+.detail-price b {
+  color: #000;
+}
+
+.detail-description {
+  margin-top: 10px;
+  line-height: 1.6;
+}
+
+.detail-price {
+  display: block;
+  font-size: 22px;
+  color: #e53935;
+  margin-top: 15px;
+}
+
+.details-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.btn-add-cart,
+.btn-home {
+  padding: 12px 18px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 15px;
+  color: #fff;
+  transition: background-color 0.3s;
+}
+
+.btn-add-cart {
+  background-color: #ff9f00;
+}
+
+.btn-add-cart:hover {
+  background-color: #fb8c00;
+}
+
+.btn-home {
+  background-color: #2874f0;
+}
+
+.btn-home:hover {
+  background-color: #0f5bd3;
+}
+
+.added-feedback {
+  margin-top: 12px;
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #e8f5e9;
+  color: #2e7d32;
+  font-size: 14px;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.details-review {
+  grid-column: span 2;
+  margin-top: 10px;
+}
+
+.details-review h1 {
+  font-size: 24px;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.no-reviews {
+  margin-top: 14px;
+  color: #666;
+}
+
+.review-box {
+  background: #fafafa;
+  padding: 15px;
+  margin-top: 15px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ratings {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.comment {
+  font-size: 14px;
+  color: #444;
+  margin-bottom: 6px;
+}
+
+.name {
+  font-size: 13px;
+  color: #777;
+}
+
+@media (max-width: 768px) {
+  .details-card {
+    grid-template-columns: 1fr;
+  }
+
+  .details-review {
+    grid-column: span 1;
+  }
+}

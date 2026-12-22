@@ -1,0 +1,160 @@
+.navbar-wrapper {
+  background-color: #fff;
+  padding: 16px 12px;
+  border-bottom: 1px solid #ececec;
+}
+
+.go-nav {
+  min-height: 60px;
+  width: min(75%, 1100px);
+  border: 1px solid gray;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 20px;
+  gap: 15px;
+  padding: 10px 28px;
+  border-radius: 35px;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s linear;
+  background-color: #fff;
+}
+
+.go-nav:hover {
+  transform: translateY(-3px);
+}
+
+.go-logo a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.go-logo h1 {
+  font-size: 30px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.go-logo h1::first-letter {
+  color: orangered;
+  font-size: 35px;
+}
+
+.go-nav-options {
+  flex-basis: 25%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 16px;
+}
+
+.go-nav-options a {
+  text-decoration: none;
+  color: rgb(78, 75, 75);
+  font-weight: 600;
+  position: relative;
+  padding-bottom: 5px;
+}
+
+.go-nav-options a::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 3px;
+  background-color: blue;
+  transition: width 0.5s ease;
+}
+
+.go-nav-options a:hover {
+  color: blue;
+}
+
+.go-nav-options a:hover::after {
+  width: 100%;
+}
+
+.go-search-box {
+  width: 300px;
+  max-width: 100%;
+  height: 42px;
+  border: 1px solid gray;
+  display: flex;
+  border-radius: 25px;
+  overflow: hidden;
+  background-color: #fff;
+}
+
+.go-search-box:focus-within {
+  box-shadow: 0 0 10px rgb(108, 101, 185);
+}
+
+.go-search-box input {
+  height: 100%;
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  padding: 0 8px 0 18px;
+  font-size: 16px;
+}
+
+.go-search-logo {
+  height: 100%;
+  width: 44px;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: blue;
+  color: #fff;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.go-cart-link a {
+  position: relative;
+  color: #2c2c2c;
+  font-size: 22px;
+  text-decoration: none;
+  transition: color 0.3s linear;
+  display: inline-flex;
+  align-items: center;
+}
+
+.go-cart-link a:hover {
+  color: blue;
+}
+
+.go-cart-badge {
+  position: absolute;
+  top: -8px;
+  right: -11px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  border-radius: 999px;
+  background-color: orangered;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .go-nav {
+    width: 95%;
+    flex-wrap: wrap;
+    border-radius: 20px;
+    padding: 12px 18px;
+  }
+
+  .go-search-box {
+    order: 3;
+    width: 100%;
+  }
+}
