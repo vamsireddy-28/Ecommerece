@@ -3,7 +3,7 @@ import { QRCodeSVG } from "qrcode.react";
 import { toINR } from "../context/StoreContext.jsx";
 import "./StripePaymentModal.css";
 
-const MERCHANT_UPI_ID = import.meta.env.VITE_UPI_ID || "gocart.demo@upi";
+const MERCHANT_UPI_ID = import.meta.env.VITE_UPI_ID || "7674916524-2@ybl";
 const STRIPE_CHECKOUT_ENDPOINT = import.meta.env.VITE_STRIPE_CHECKOUT_ENDPOINT || "";
 const QR_DURATION_SECONDS = 300;
 
@@ -485,18 +485,8 @@ function StripePaymentModal({ product, onClose }) {
                         <i className="fa-solid fa-circle-xmark"></i> Test Failed Payment
                       </button>
                       <p className="stripe-demo-disclaimer">
-                        {import.meta.env.VITE_UPI_ID ? (
-                          <>
-                            Test UPI QR active for <code>{MERCHANT_UPI_ID}</code> — verify the amount
-                            in your UPI app before confirming.
-                          </>
-                        ) : (
-                          <>
-                            Demo QR uses <code>{MERCHANT_UPI_ID}</code>. Set{" "}
-                            <code>VITE_UPI_ID</code> or connect a Stripe backend (
-                            <code>VITE_STRIPE_CHECKOUT_ENDPOINT</code>) to accept real payments.
-                          </>
-                        )}
+                        Test UPI QR active for <code>{MERCHANT_UPI_ID}</code> — verify the amount
+                        in your UPI app before confirming.
                       </p>
                     </>
                   )}
